@@ -16,7 +16,7 @@ git clone https://github.com/allanrogerr/console.git
 ```
 
 
-c. Download swagger using instruction for Static library on:
+c. Download swagger using instruction for "Static library" on:
 ```
 https://github.com/go-swagger/go-swagger/blob/master/docs/install.md 
 ```
